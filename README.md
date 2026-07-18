@@ -22,4 +22,3 @@ By night the AI is wiring content for PostBandit's users.
 
 ---
 
-> *I don't wait for a team to build something real.*
